@@ -134,7 +134,7 @@
   "recordSortMode": "newest",
   "jsdelivr": true,
   "completionModel": "note-gen-chat",
-  "editorViewMode": "source",
+  "editorViewMode": "visual",
   "audioModel": "",
   "recordTextSize": "sm",
   "commitModel": "note-gen-chat",
