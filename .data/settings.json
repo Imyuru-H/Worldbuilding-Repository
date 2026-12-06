@@ -1,89 +1,4 @@
 {
-  "giteaCustomUrl": "",
-  "outlinePosition": "right",
-  "enableImageRecognition": true,
-  "canvasInsertBehavior": "select",
-  "showMobileEditorToolbar": true,
-  "embeddingModel": "note-gen-embedding",
-  "codeTheme": "github",
-  "editorModel": "",
-  "editorSourceWrap": true,
-  "enableOutline": false,
-  "canvasManagerViewMode": "grid",
-  "giteaInstanceType": "gitea.com",
-  "speechToTextMode": "auto",
-  "canvasGridStyle": "dots",
-  "placeholderModel": "",
-  "recordTextSize": "sm",
-  "recordViewMode": "list",
-  "canvasMinimapVisible": true,
-  "recordCompletionBehavior": "highlight",
-  "rerankingModel": "",
-  "editorLineHeight": "comfortable",
-  "agentSystemPromptExtension": "",
-  "recordSortMode": "newest",
-  "canvasGridGap": 20,
-  "showEditorUndoRedo": true,
-  "commitModel": "note-gen-chat",
-  "language": "简体中文",
-  "textToSpeechMode": "auto",
-  "markDescModel": "note-gen-chat",
-  "canvasWheelBehavior": "zoom",
-  "editorContentWidth": "full",
-  "canvasDefaultZoom": 1,
-  "fixedRecordTagId": null,
-  "gitlabInstanceType": "gitlab.com",
-  "githubCustomImageRepo": "",
-  "imageMethodModel": "",
-  "fileManagerTextSize": "sm",
-  "darkMode": "system",
-  "completionModel": "note-gen-chat",
-  "outlinePlacement": "editor",
-  "showEditorStats": true,
-  "audioModel": "",
-  "canvasManagerSortMode": "updated",
-  "recordSaveTargetMode": "current",
-  "autoUpdate": true,
-  "sttModel": "note-gen-free-note-gen-stt",
-  "jsdelivr": true,
-  "primaryModel": "note-gen-chat",
-  "recordToolbarConfig": [
-    {
-      "enabled": true,
-      "id": "text",
-      "order": 0
-    },
-    {
-      "enabled": true,
-      "id": "recording",
-      "order": 1
-    },
-    {
-      "enabled": true,
-      "id": "scan",
-      "order": 2
-    },
-    {
-      "enabled": true,
-      "id": "image",
-      "order": 3
-    },
-    {
-      "enabled": true,
-      "id": "link",
-      "order": 4
-    },
-    {
-      "enabled": true,
-      "id": "file",
-      "order": 5
-    },
-    {
-      "enabled": true,
-      "id": "todo",
-      "order": 6
-    }
-  ],
   "templateList": [
     {
       "content": "整理成一篇详细完整的笔记。\n满足以下格式要求：\n- 如果是代码，必须完整保留，不要随意生成。\n- 文字复制的内容尽量不要修改，只处理格式化后的内容。",
@@ -100,11 +15,18 @@
       "title": "周报"
     }
   ],
+  "enableImageRecognition": true,
+  "canvasInsertBehavior": "select",
+  "darkMode": "system",
   "canvasSnapToGrid": false,
-  "editorViewMode": "visual",
-  "showSourceLineNumbers": true,
+  "textToSpeechMode": "auto",
+  "canvasDefaultZoom": 1,
+  "showEditorStats": true,
+  "sttModel": "note-gen-free-note-gen-stt",
+  "recordViewMode": "list",
   "previewTheme": "github",
-  "canvasGridVisible": true,
+  "enableOutline": false,
+  "codeTheme": "github",
   "customThemeColors": {
     "dark": {
       "accent": null,
@@ -143,5 +65,83 @@
       "thirdForeground": null
     }
   },
-  "gitlabCustomUrl": ""
+  "editorLineHeight": "comfortable",
+  "editorModel": "",
+  "outlinePlacement": "editor",
+  "recordCompletionBehavior": "highlight",
+  "rerankingModel": "",
+  "canvasManagerSortMode": "updated",
+  "agentSystemPromptExtension": "",
+  "canvasMinimapVisible": true,
+  "giteaInstanceType": "gitea.com",
+  "editorContentWidth": "full",
+  "canvasWheelBehavior": "zoom",
+  "language": "简体中文",
+  "canvasManagerViewMode": "grid",
+  "fileManagerTextSize": "sm",
+  "fixedRecordTagId": null,
+  "gitlabCustomUrl": "",
+  "markDescModel": "note-gen-chat",
+  "recordToolbarConfig": [
+    {
+      "enabled": true,
+      "id": "text",
+      "order": 0
+    },
+    {
+      "enabled": true,
+      "id": "recording",
+      "order": 1
+    },
+    {
+      "enabled": true,
+      "id": "scan",
+      "order": 2
+    },
+    {
+      "enabled": true,
+      "id": "image",
+      "order": 3
+    },
+    {
+      "enabled": true,
+      "id": "link",
+      "order": 4
+    },
+    {
+      "enabled": true,
+      "id": "file",
+      "order": 5
+    },
+    {
+      "enabled": true,
+      "id": "todo",
+      "order": 6
+    }
+  ],
+  "outlinePosition": "right",
+  "primaryModel": "note-gen-chat",
+  "githubCustomImageRepo": "",
+  "giteaCustomUrl": "",
+  "canvasGridGap": 20,
+  "canvasGridStyle": "dots",
+  "imageMethodModel": "",
+  "editorSourceWrap": true,
+  "recordSaveTargetMode": "current",
+  "gitlabInstanceType": "gitlab.com",
+  "showEditorUndoRedo": true,
+  "autoUpdate": true,
+  "recordSortMode": "newest",
+  "jsdelivr": true,
+  "completionModel": "note-gen-chat",
+  "editorViewMode": "source",
+  "audioModel": "",
+  "recordTextSize": "sm",
+  "commitModel": "note-gen-chat",
+  "canvasGridVisible": true,
+  "showSourceLineNumbers": true,
+  "showMobileEditorToolbar": true,
+  "speechToTextMode": "auto",
+  "embeddingModel": "note-gen-embedding",
+  "placeholderModel": ""
 }
