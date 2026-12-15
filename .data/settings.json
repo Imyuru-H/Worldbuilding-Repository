@@ -1,32 +1,55 @@
 {
-  "templateList": [
+  "sttModel": "note-gen-free-note-gen-stt",
+  "editorViewMode": "source",
+  "recordToolbarConfig": [
     {
-      "content": "整理成一篇详细完整的笔记。\n满足以下格式要求：\n- 如果是代码，必须完整保留，不要随意生成。\n- 文字复制的内容尽量不要修改，只处理格式化后的内容。",
-      "id": "0",
-      "range": "all",
-      "status": true,
-      "title": "笔记"
+      "enabled": true,
+      "id": "text",
+      "order": 0
     },
     {
-      "content": "最近一周的记录整理成一篇周报，将每条记录形成一句总结，每条不超过50字。",
-      "id": "1",
-      "range": "week",
-      "status": true,
-      "title": "周报"
+      "enabled": true,
+      "id": "recording",
+      "order": 1
+    },
+    {
+      "enabled": true,
+      "id": "scan",
+      "order": 2
+    },
+    {
+      "enabled": true,
+      "id": "image",
+      "order": 3
+    },
+    {
+      "enabled": true,
+      "id": "link",
+      "order": 4
+    },
+    {
+      "enabled": true,
+      "id": "file",
+      "order": 5
+    },
+    {
+      "enabled": true,
+      "id": "todo",
+      "order": 6
     }
   ],
-  "enableImageRecognition": true,
-  "canvasInsertBehavior": "select",
-  "darkMode": "system",
+  "giteaInstanceType": "gitea.com",
+  "commitModel": "note-gen-chat",
+  "completionModel": "note-gen-chat",
   "canvasSnapToGrid": false,
-  "textToSpeechMode": "auto",
-  "canvasDefaultZoom": 1,
-  "showEditorStats": true,
-  "sttModel": "note-gen-free-note-gen-stt",
-  "recordViewMode": "list",
-  "previewTheme": "github",
-  "enableOutline": false,
-  "codeTheme": "github",
+  "autoUpdate": true,
+  "editorLineHeight": "comfortable",
+  "embeddingModel": "note-gen-embedding",
+  "showMobileEditorToolbar": true,
+  "editorModel": "",
+  "outlinePosition": "right",
+  "fixedRecordTagId": null,
+  "recordTextSize": "sm",
   "customThemeColors": {
     "dark": {
       "accent": null,
@@ -65,83 +88,60 @@
       "thirdForeground": null
     }
   },
-  "editorLineHeight": "comfortable",
-  "editorModel": "",
-  "outlinePlacement": "editor",
+  "primaryModel": "note-gen-chat",
+  "canvasDefaultZoom": 1,
   "recordCompletionBehavior": "highlight",
-  "rerankingModel": "",
-  "canvasManagerSortMode": "updated",
-  "agentSystemPromptExtension": "",
-  "canvasMinimapVisible": true,
-  "giteaInstanceType": "gitea.com",
-  "editorContentWidth": "full",
-  "canvasWheelBehavior": "zoom",
-  "language": "简体中文",
+  "recordSortMode": "newest",
+  "imageMethodModel": "",
+  "recordSaveTargetMode": "current",
+  "placeholderModel": "",
+  "showEditorStats": true,
+  "enableOutline": false,
   "canvasManagerViewMode": "grid",
-  "fileManagerTextSize": "sm",
-  "fixedRecordTagId": null,
-  "gitlabCustomUrl": "",
-  "markDescModel": "note-gen-chat",
-  "recordToolbarConfig": [
+  "darkMode": "system",
+  "canvasGridVisible": true,
+  "agentSystemPromptExtension": "",
+  "canvasWheelBehavior": "zoom",
+  "canvasInsertBehavior": "select",
+  "templateList": [
     {
-      "enabled": true,
-      "id": "text",
-      "order": 0
+      "content": "整理成一篇详细完整的笔记。\n满足以下格式要求：\n- 如果是代码，必须完整保留，不要随意生成。\n- 文字复制的内容尽量不要修改，只处理格式化后的内容。",
+      "id": "0",
+      "range": "all",
+      "status": true,
+      "title": "笔记"
     },
     {
-      "enabled": true,
-      "id": "recording",
-      "order": 1
-    },
-    {
-      "enabled": true,
-      "id": "scan",
-      "order": 2
-    },
-    {
-      "enabled": true,
-      "id": "image",
-      "order": 3
-    },
-    {
-      "enabled": true,
-      "id": "link",
-      "order": 4
-    },
-    {
-      "enabled": true,
-      "id": "file",
-      "order": 5
-    },
-    {
-      "enabled": true,
-      "id": "todo",
-      "order": 6
+      "content": "最近一周的记录整理成一篇周报，将每条记录形成一句总结，每条不超过50字。",
+      "id": "1",
+      "range": "week",
+      "status": true,
+      "title": "周报"
     }
   ],
-  "outlinePosition": "right",
-  "primaryModel": "note-gen-chat",
-  "githubCustomImageRepo": "",
-  "giteaCustomUrl": "",
+  "editorContentWidth": "full",
+  "canvasManagerSortMode": "updated",
+  "previewTheme": "github",
   "canvasGridGap": 20,
-  "canvasGridStyle": "dots",
-  "imageMethodModel": "",
-  "editorSourceWrap": true,
-  "recordSaveTargetMode": "current",
-  "gitlabInstanceType": "gitlab.com",
-  "showEditorUndoRedo": true,
-  "autoUpdate": true,
-  "recordSortMode": "newest",
-  "jsdelivr": true,
-  "completionModel": "note-gen-chat",
-  "editorViewMode": "visual",
-  "audioModel": "",
-  "recordTextSize": "sm",
-  "commitModel": "note-gen-chat",
-  "canvasGridVisible": true,
   "showSourceLineNumbers": true,
-  "showMobileEditorToolbar": true,
+  "codeTheme": "github",
+  "showEditorUndoRedo": true,
+  "canvasGridStyle": "dots",
+  "language": "简体中文",
+  "giteaCustomUrl": "",
+  "textToSpeechMode": "auto",
+  "gitlabCustomUrl": "",
+  "jsdelivr": true,
+  "markDescModel": "note-gen-chat",
+  "editorSourceWrap": true,
   "speechToTextMode": "auto",
-  "embeddingModel": "note-gen-embedding",
-  "placeholderModel": ""
+  "audioModel": "",
+  "fileManagerTextSize": "sm",
+  "githubCustomImageRepo": "",
+  "outlinePlacement": "editor",
+  "enableImageRecognition": true,
+  "rerankingModel": "",
+  "canvasMinimapVisible": true,
+  "gitlabInstanceType": "gitlab.com",
+  "recordViewMode": "list"
 }
