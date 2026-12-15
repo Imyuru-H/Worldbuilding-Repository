@@ -1,6 +1,6 @@
 {
   "sttModel": "note-gen-free-note-gen-stt",
-  "editorViewMode": "source",
+  "editorViewMode": "visual",
   "recordToolbarConfig": [
     {
       "enabled": true,
