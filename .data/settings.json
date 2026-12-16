@@ -6,7 +6,7 @@
   "sttModel": "note-gen-free-note-gen-stt",
   "fixedRecordTagId": null,
   "recordViewMode": "list",
-  "editorViewMode": "source",
+  "editorViewMode": "visual",
   "canvasMinimapVisible": true,
   "giteaInstanceType": "gitea.com",
   "primaryModel": "note-gen-chat",
